@@ -3,8 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mystyle.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <title>Resturant Project</title>
-</html>
+</head>
+
 <body>
-    <h1>Welcome to the Sample HTML Page</h1>
-    <p>This is a simple HTML document structure.</p>    
+    <header>
+        <div class="header-container">
+            <h1>Little Corner Resturant</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Reservations</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+        <section class="hero">
+            <h2>Welcome to Your Favorite Place</h2>
+            <p>"Welcome! At our resturant, we believe in fresh, local ingredients. Let us serve you a taste of home.</p>
+    </section>
+
+    
+    <section id="menu">
+            <h2>Our Menu</h2>
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Margherita Pizza</td>
+                        <td>Classic pizza with fresh mozzarella, San Marzano tomatoes, basil, and a drizzle of olive oil.</td>
+                        <td>$12.50</td>
+                    </tr>
+                    <tr>
+                        <td>Signature Hamburger</td>
+                        <td>Grilled beef patty with cheddar, lettuce, tomato, pickles and house sauce on a toasted brioche bun.</td>
+                        <td>$10.00</td>
+                    </tr>
+                    <tr>
+                        <td>Street Tacos (3)</td>
+                        <td>Three corn tortillas filled with seasoned chicken, onion, cilantro and a squeeze of lime.</td>
+                        <td>$9.00</td>
+                    </tr>
+                </tbody>
+            </table>
+    </section>
+
+    <section id="gallery">
+        <h2><i class="fa-solid fa-images" style="margin-right:8px"></i>Gallery</h2>
+        <p>Photos, a short video, and an audio clip showcasing our place.</p>
+
+        <div class="gallery">
+            <figure>
+                <img src="https://picsum.photos/id/163/367/267">
+                <figcaption>Warm seating area</figcaption>
+            </figure>
+            <figure>
+                <img src="https://picsum.photos/id/75/367/267" alt="Fresh Ingredients">
+                <figcaption>Fresh ingredients</figcaption>
+            </figure>
+            <figure>
+                <img src="https://picsum.photos/id/431/367/267" alt="Signtature Dish">
+                <figcaption>Our signature dish</figcaption>
+            </figure>
+            <figure>
+                <img src="https://picsum.photos/id/281/367/267" alt="Evening Vibes">
+                <figcaption>Evening vibes</figcaption>
+            </figure>
+        </div>
+
+        <div class="media-row">
+            <div class="media-item">
+                <h3><i class="fa-solid fa-video" style="margin-right:8px"></i>Watch: Short Clip</h3>
+                <video controls width="720" poster="https://elements.envato.com/coffee-G264BS7">
+                    <source src="https://video-previews.elements.envatousercontent.com/files/15be72be-1a4d-4c2d-b1a6-a2e3a061549b/video_preview_h264.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div class="media-item">
+                <h3><i class="fa-solid fa-music" style="margin-right:8px"></i>Listen: Ambient Track</h3>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="booking">
+        <h2><i class="fa-solid fa-calendar-check" style="margin-right:8px"></i>Book a Table</h2>
+        <p>Reserve your table — we look forward to serving you. Fields marked with * are required.</p>
+
+        <form class="booking-form" action="#" method="post" aria-labelledby="booking-form-title">
+            <div class="form-group">
+                <label for="fullName">Full name *</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Your full name" required autocomplete="name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone number *</label>
+                <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" required autocomplete="tel">
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of guests *</label>
+                <input id="guests" name="guests" type="number" min="1" max="20" value="2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date *</label>
+                <input id="date" name="date" type="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="time">Time *</label>
+                <input id="time" name="time" type="time" required>
+            </div>
+
+            <div class="form-group form-full">
+                <label for="requests">Special requests</label>
+                <textarea id="requests" name="requests" rows="4" placeholder="Dietary needs, seating preferences, celebrations..."></textarea>
+            </div>
+
+            <div class="form-group form-full">
+                <button type="submit" class="btn-primary"><i class="fa-solid fa-check" style="margin-right:8px"></i>Book a Table</button>
+            </div>
+        </form>
+    </section>
+
+</body>
+</html>
+
